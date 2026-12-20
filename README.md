@@ -1,3 +1,6 @@
+# Autor/Coder
+Jan Teichelmann
+
 # Fotogram
 ## Projektvorstellung
 - Erstes JavaScript-Projekt
