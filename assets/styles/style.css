@@ -1,0 +1,12 @@
+/* 00_ALLGEMEIN */
+
+/* 00_01 Variablen */
+
+:root {
+    --header-footer-bg-color: #09212A;
+    --general-text-color: #FFFFFF;
+    --footer-text-color: #99ACB3;
+    --counter-text-color: #F5F5F5;
+    --primary-accent: #FD5B4F; 
+}
+

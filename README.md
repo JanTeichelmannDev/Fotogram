@@ -2,6 +2,13 @@
 Jan Teichelmann
 
 # Fotogram
-## Projektvorstellung
-- Erstes JavaScript-Projekt
-- Fokus liegt auf den ersten wichtigen Programmiergrundlagen
+
+## Projekt-Details
+### Allgemein
+- Erstes **JavaScript-Projekt**: Anwendung wichtiger **JavaScript-Grundlagen**
+- Berücksichtigung gültiger **HTML- und CSS-Standards**
+- Professionelle **Responsive Web Design**-Umsetzung
+- Einhaltung gängiger **WCAG Best Practices**
+
+### Funktionalität
+
